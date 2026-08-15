@@ -3,6 +3,7 @@
 import Food from "./Food"; // Food components
 import Footer from "./Footer"; //Footer Componemt
 import Header from "./Header"; // Header Component
+import Info from "./Info";
 
 const App = () => {
   return (
@@ -10,9 +11,10 @@ const App = () => {
       <Footer />
       <br />
       <Header />
-      <Food />
-      <Food />
+      <br />
+      <Info />
 
+      <Food />
       <Footer />
     </>
   );
