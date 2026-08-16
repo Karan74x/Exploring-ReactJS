@@ -1,19 +1,30 @@
-//props =   read-only properties that are shared between components
-//          A Parent component can send data to a child component
-//         <Component key=value />
+import PropTypes from "prop-types";
 
-//Parent Component -> App.jsx
-//child component -> Student.jsx
+// Props = read-only data passed from Parent → Child
+// Parent: App.jsx
+// Child: Student.jsx
+// Syntax: <Component key={value} />
 
-function Student(props) {
+// Default values are used when props are not passed.
+function Student({ name = "Guest", age = 0, isStudent = false, grade = "F" }) {
   return (
     <div className="student">
-      <p>Name: {props.name}</p>
-      <p>Age: {props.age}</p>
-      <p>Student: {props.isStudent ? "Yes" : "No"}</p>
-      <p>Grade: {props.grade}</p>
+      <p>Name: {name}</p>
+      <p>Age: {age}</p>
+      <p>Student: {isStudent ? "Yes" : "No"}</p>
+      <p>Grade: {grade}</p>
     </div>
   );
 }
+
+// PropTypes = checks the data type of props.
+// Wrong type → warning in the console.
+
+Student.propTypes = {
+  name: PropTypes.string,
+  age: PropTypes.number,
+  isStudent: PropTypes.bool,
+  grade: PropTypes.string,
+};
 
 export default Student;
