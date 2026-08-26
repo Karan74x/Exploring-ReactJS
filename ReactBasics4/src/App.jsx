@@ -1,21 +1,25 @@
-import { useState } from "react";
-
 const App = () => {
-  const [Count, setCount] = useState(0);
-  function Increase() {
-    setCount(Count + 1);
-  }
-  function Decrease() {
-    setCount(Count - 1);
-  }
+  const submitHandler = (e) => {
+    e.preventDefault();
+    console.log("Details", e);
+  };
+
   return (
     <div>
-      <h3>Count: {Count}</h3>
-      <button onClick={Increase}>Increment</button>
-      <br />
-      <br />
-      <br />
-      <button onClick={Decrease}>Decrement</button>
+      <form onSubmit={submitHandler}>
+        <input
+          className="px-4 py-3 m-5 rounded text-red-600"
+          type="text"
+          placeholder="Enter your Name"
+        />
+
+        <button
+          type="submit"
+          className="rounded px-4 py-3 text-white font-semibold bg-emerald-600"
+        >
+          Submit
+        </button>
+      </form>
     </div>
   );
 };

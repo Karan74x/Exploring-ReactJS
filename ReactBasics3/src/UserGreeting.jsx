@@ -1,3 +1,5 @@
+import PropTypes from "prop-types";
+
 // Conditional rendering = rendering different UI based on a condition.
 // Example: show Welcome if logged in, otherwise show Login.
 
@@ -9,4 +11,8 @@ function UserGreeting({ isLoggedIn = false, username = "guest" }) {
   );
 }
 
+UserGreeting.proptypes = {
+  isLoggedIn: PropTypes.bool,
+  username: PropTypes.string,
+};
 export default UserGreeting;

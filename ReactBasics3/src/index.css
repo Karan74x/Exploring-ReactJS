@@ -20,3 +20,7 @@
   font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
   border-radius: 20px;
 }
+body {
+  color: #fff;
+  background: #000;
+}
