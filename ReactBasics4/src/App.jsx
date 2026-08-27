@@ -1,12 +1,9 @@
-const App = () => {
-  const submitHandler = (e) => {
-    e.preventDefault();
-    console.log("Details", e);
-  };
+import TwoWayBinding from "./TwoWayBinding";
 
+const App = () => {
   return (
     <div>
-      <form onSubmit={submitHandler}>
+      <form>
         <input
           className="px-4 py-3 m-5 rounded text-red-600"
           type="text"
@@ -20,6 +17,8 @@ const App = () => {
           Submit
         </button>
       </form>
+
+      <TwoWayBinding />
     </div>
   );
 };
