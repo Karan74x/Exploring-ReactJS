@@ -1,4 +1,5 @@
-import TwoWayBinding from "./TwoWayBinding";
+import Navbar from "./components/Navbar";
+import TwoWayBinding from "./components/TwoWayBinding";
 
 const App = () => {
   return (
@@ -17,8 +18,9 @@ const App = () => {
           Submit
         </button>
       </form>
-
       <TwoWayBinding />
+      <Navbar />
+      <Navbar />
     </div>
   );
 };
