@@ -1,5 +1,4 @@
 const Card = (props) => {
-  console.log(props);
   return (
     <div className="mr-7 bg-white text-black inline-block p-6 text-center rounded mb-10">
       <img

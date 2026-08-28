@@ -1,5 +1,11 @@
+import { Route, Routes } from "react-router-dom";
 import Card from "./components/Card";
 import Example1 from "./components/Example";
+import Photos from "./components/Photos";
+//Implementing React-Router-Dom -> Routes, Route
+import About from "./pages/About";
+import Contact from "./pages/Contact";
+import Home from "./pages/Home";
 const App = () => {
   const users = [
     {
@@ -31,8 +37,15 @@ const App = () => {
       profilePhoto: "https://i.pravatar.cc/150?img=2",
     },
   ];
+
   return (
     <div>
+      <Routes>
+        <Route path="/home" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+
       {users.map(function (user, idx) {
         return (
           <Card
@@ -46,6 +59,8 @@ const App = () => {
         );
       })}
       <Example1 name="James Bond" />
+      <br />
+      <Photos />
     </div>
   );
 };
