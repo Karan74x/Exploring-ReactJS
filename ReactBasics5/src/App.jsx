@@ -1,5 +1,5 @@
 import Card from "./components/Card";
-
+import Example1 from "./components/Example";
 const App = () => {
   const users = [
     {
@@ -45,6 +45,7 @@ const App = () => {
           />
         );
       })}
+      <Example1 name="James Bond" />
     </div>
   );
 };

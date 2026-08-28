@@ -8,7 +8,7 @@ const Card = (props) => {
         alt=""
       />
       <h1 className="text-2xl font-semibold mb-4">{props.name}</h1>
-      <h3>Profile : {props.profile} </h3>
+      <h3 className="text-blue-500 text-xl">Profile : {props.profile} </h3>
       <h4>Age : {props.age}</h4>
       <h2>City : {props.city} </h2>
       <button className="mt-5 rounded-full bg-emerald-700 text-white px-4 py-2 ">
