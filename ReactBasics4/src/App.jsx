@@ -1,9 +1,12 @@
+import Header from "./components/Header";
 import Navbar from "./components/Navbar";
 import TwoWayBinding from "./components/TwoWayBinding";
 
 const App = () => {
   return (
     <div>
+      <Header />
+      <br />
       <form>
         <input
           className="px-4 py-3 m-5 rounded text-red-600"
@@ -18,8 +21,9 @@ const App = () => {
           Submit
         </button>
       </form>
+      <br />
       <TwoWayBinding />
-      <Navbar />
+      <br />
       <Navbar />
     </div>
   );
