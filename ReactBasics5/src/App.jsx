@@ -3,6 +3,7 @@ import Card from "./components/Card";
 import Example1 from "./components/Example";
 import Photos from "./components/Photos";
 //Implementing React-Router-Dom -> Routes, Route
+import Header from "./components/Header";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Home from "./pages/Home";
@@ -40,6 +41,7 @@ const App = () => {
 
   return (
     <div>
+      <Header />
       <Routes>
         <Route path="/home" element={<Home />} />
         <Route path="/about" element={<About />} />
