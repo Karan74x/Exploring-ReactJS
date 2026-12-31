@@ -1,5 +1,3 @@
-import React from "react";
-
 function Example() {
   return (
     <div className=" bg-blue-400 size-20 w-80 p-8">
